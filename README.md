@@ -2,7 +2,7 @@
 
 ![Screenshot do Meu Projeto](/public/Logo.png)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/tiagofreitasmachado/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tiagofreitasmachado/)
 [![Portifólio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=white)](https://portfolio-pessoal-mu-virid.vercel.app)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tiagofreitasmachadotj@gmail.com)
 
@@ -31,11 +31,6 @@ Sou um Desenvolvedor Backend apaixonado por Criação de Programas e Jogos. Ador
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
 ![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white)
-
-## 📊 Estatísticas do GitHub
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SrFearless&area=false&hide_border=true&hide_title=true&theme=gotham" height="250" alt="activity-graph graph"  />
-</div>
 
 # 📌 Projeto
 ### 🏆 Fichamer
